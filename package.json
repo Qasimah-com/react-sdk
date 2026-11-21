@@ -1,0 +1,42 @@
+{
+  "name": "qasimha-react-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "npm --prefix ../../sdks/node/examples/demo-merchant-server install --no-audit --no-fund && node scripts/server.mjs",
+    "demo": "vite --config demo/vite.config.ts",
+    "build": "tsup --config packages/qasimha-react/tsup.config.ts",
+    "build:demo": "vite build --config demo/vite.config.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint .",
+    "e2e": "playwright test",
+    "pack": "npm run build && cd packages/qasimha-react && npm pack"
+  },
+  "packageManager": "npm@10.9.8",
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router": "^7.18.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@playwright/test": "^1.63.0",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.1.0",
+    "eslint": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.1.0",
+    "globals": "^17.0.0",
+    "jsdom": "^28.0.0",
+    "tsup": "^8.5.0",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.71.0",
+    "vite": "^8.3.0",
+    "vitest": "^5.0.0"
+  }
+}
