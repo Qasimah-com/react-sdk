@@ -5,7 +5,7 @@ import { parseReturnUrl, validatePaymentUrl, validateReturnUrl } from './return-
 import type { CheckoutResult, CheckoutSession, Language, MerchantUrl, PayOptions } from './types';
 
 export const CHANNEL_NAME = 'qasimha-checkout';
-export const POPUP_NAME = 'qasimha_checkout';
+export const POPUP_NAME = 'qasimha_sdk';
 const ACK_TIMEOUT_MS = 400;
 const POLL_MS = 500;
 

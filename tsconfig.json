@@ -4,7 +4,7 @@
     "lib": ["ES2022", "DOM", "DOM.Iterable"],
     "types": ["node", "vite/client"],
     "paths": {
-      "@qasimha/react": ["./packages/qasimha-react/src/index.ts"]
+      "@qasimha/react-sdk": ["./packages/qasimha-react/src/index.ts"]
     }
   },
   "include": [

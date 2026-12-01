@@ -1,4 +1,4 @@
-# React workspace — `@qasimha/react` and its reference store
+# React workspace — `@qasimha/react-sdk` and its reference store
 
 New to Qasimha? Start with [Getting started](../../docs/getting-started.md) for the overall
 integration flow. Installation and configuration for every platform:
@@ -6,7 +6,7 @@ integration flow. Installation and configuration for every platform:
 
 | Path | What it is |
 |---|---|
-| `packages/qasimha-react/` | The SDK, `@qasimha/react`. Read its [README](packages/qasimha-react/README.md) for install and configuration. |
+| `packages/qasimha-react/` | The SDK, `@qasimha/react-sdk`. Read its [README](packages/qasimha-react/README.md) for install and configuration. |
 | `demo/` | A reference store (Arabic/English, Vite + React Router) that uses the SDK the way a merchant integration would. Copy from it freely. |
 | `../../sdks/<lang>/examples/` | Reference merchant backends — Node, PHP, .NET or Java, all exposing the same API. `npm run server` starts the Node one. |
 | `e2e/` | Playwright tests that drive the reference store end to end. |
@@ -27,7 +27,7 @@ To run the reference store in this folder, nothing needs configuring: every vari
 
 ## Build the package
 
-`@qasimha/react` 0.1.0 is not yet on npm. Build an installable file from this folder:
+`@qasimha/react-sdk` 0.1.0 is not yet on npm. Build an installable file from this folder:
 
 ```bash
 npm ci

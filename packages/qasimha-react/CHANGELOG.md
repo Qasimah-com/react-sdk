@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `@qasimha/react` are documented in this file.
+All notable changes to `@qasimha/react-sdk` are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this package
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
@@ -19,7 +19,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `usePlans(amount, lang?)` — plan quote with the publishable key.
 - Components: `<QasimhaAmount>`, `<QasimhaPromo>`, `<QasimhaPaymentOption>`, `<QasimhaPayButton>`,
   `<QasimhaPlanDialog>`, `<QasimhaWidget>`.
-- Framework-free core shared with `@qasimha/angular`: same popup name and channel messages.
+- Framework-free core shared with `@qasimha/angular-sdk`: same popup name and channel messages.
 
 ### Fixed
 
@@ -31,4 +31,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Unmounting `<QasimhaProvider>` cancels a running popup checkout and releases its channel and
   window poller.
 - `<QasimhaPaymentOption>` without `selected` keeps its own selection, like `[(selected)]` in
-  `@qasimha/angular`.
+  `@qasimha/angular-sdk`.

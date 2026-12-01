@@ -1,5 +1,5 @@
 {
-  "name": "@qasimha/react",
+  "name": "@qasimha/react-sdk",
   "version": "0.1.0",
   "description": "Qasimha checkout for React: hosted checkout (redirect or popup), return handling, instalment plans, payment-option and pay-button components.",
   "license": "MIT",

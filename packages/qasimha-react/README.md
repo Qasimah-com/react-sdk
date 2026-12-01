@@ -1,17 +1,17 @@
-# @qasimha/react
+# @qasimha/react-sdk
 
 New to Qasimha? Start with [Getting started](../../../../docs/getting-started.md) for the overall
 integration flow; this page covers the React package only.
 
 Qasimha checkout for React apps. Your server creates the checkout session with a server SDK
-(`@qasimha/sdk`, `qasimha/php-sdk`, `Qasimha.Sdk`, `com.qasimha:qasimha-sdk`); this package
+(`@qasimha/sdk`, `qasimha/sdk`, `Qasimha.Sdk`, `com.qasimha:sdk`); this package
 presents the hosted checkout, reads the outcome when the shopper comes back, and shows instalment
 plans on product, cart and checkout pages.
 
 - React 18 or 19, hooks and function components, StrictMode-safe
 - No secret on the browser: the only credential is the publishable key (`pk_test_…` / `pk_live_…`)
 - No runtime dependency besides React itself; ESM with TypeScript types
-- Interoperates with `@qasimha/angular`: same popup name and `BroadcastChannel` messages
+- Interoperates with `@qasimha/angular-sdk`: same popup name and `BroadcastChannel` messages
 
 A reference store built with this package lives in [`../../demo`](../../demo), with a reference
 backend in [`sdks/node/examples/demo-merchant-server`](../../../../sdks/node/examples/demo-merchant-server)
@@ -44,7 +44,7 @@ Skip on a first integration: popup mode, `<QasimhaPaymentOption>`, the plan comp
 The smallest integration that takes a payment (redirect mode, no plans, no publishable key):
 
 ```tsx
-import { QasimhaProvider, QasimhaPayButton, useQasimhaReturn } from '@qasimha/react';
+import { QasimhaProvider, QasimhaPayButton, useQasimhaReturn } from '@qasimha/react-sdk';
 
 const createSession = () => fetch('/api/checkout', { method: 'POST' }).then((r) => r.json()); // { paymentUrl }
 
@@ -88,13 +88,13 @@ cp <path-to-repository>/web/react/packages/qasimha-react/qasimha-react-0.1.0.tgz
 npm install ./vendor/qasimha-react-0.1.0.tgz
 ```
 
-Your `package.json` then lists `"@qasimha/react": "file:vendor/qasimha-react-0.1.0.tgz"`.
+Your `package.json` then lists `"@qasimha/react-sdk": "file:vendor/qasimha-react-0.1.0.tgz"`.
 Commit `vendor/` so your CI installs the same file. Imports are the same as for the npm package.
 
 Once the package is published:
 
 ```bash
-npm install @qasimha/react
+npm install @qasimha/react-sdk
 ```
 
 Peer dependency: `react` 18.2 or later (18 or 19).
@@ -107,7 +107,7 @@ Wrap the app once. The recommended setup loads the configuration from your own b
 ```tsx
 // main.tsx
 import { createRoot } from 'react-dom/client';
-import { QasimhaProvider, type QasimhaConfig } from '@qasimha/react';
+import { QasimhaProvider, type QasimhaConfig } from '@qasimha/react-sdk';
 
 const loadConfig = (): Promise<QasimhaConfig> => fetch('/api/qasimha/config').then((r) => r.json());
 
